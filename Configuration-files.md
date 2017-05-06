@@ -24,7 +24,7 @@ Boolean (0 - 1)
 
 enables/disables fullscreen, default 0
 
-#### resolution_x
+#### resolution_x
 
 Integer
 
