@@ -1,5 +1,5 @@
 # Dependencies
-The game is built in SDL2 with the SDL2_ttf and SDL2_image libraries
+The game is built in SDL2 with the SDL2_ttf, SDL_mixer and SDL2_image libraries
 
 The game is being developed in Gnu/Linux and Mac, so other platforms may or may not be supported.
 
