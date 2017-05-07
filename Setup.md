@@ -45,4 +45,4 @@ The builds are stored in the bin folder, this folder is split into different OS,
 
 # Versioning
 
-Right now the version number is taken from the number of commits in the master branch and the architecture
+Right now the version number is taken from the number of commits in the master branch and the architecture, the current compile version can be shown by running `make version`
